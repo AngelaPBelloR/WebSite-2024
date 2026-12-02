@@ -27,7 +27,7 @@ function About() {
 
                     <h1>About</h1>
                     <p>
-                       I'm visualdeisgner professional who is passionate about human development and learning. I'm motivated to achieve results through facilitating learning process and creating engaging experiences. 
+                       I'm visual designer professional passionate about human development and learning. I'm motivated to drive meaningful results by facilitating learning process and creating learner centered experiences. 
                     </p>
                 </div>
                 
@@ -40,7 +40,6 @@ function About() {
 
                     <p>
                    I specialize in t strong foundation in digital product design, front-end development, and data storytelling, I transform complex concepts into intuitive visual structures, interactive media, and accessible learning pathways. My work is grounded in the belief that effective learning design requires both compelling visual communication and research-backed educational frameworks.
-
                     </p>
                 </div>
                 <div className="framer">
