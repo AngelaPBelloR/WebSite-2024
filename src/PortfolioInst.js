@@ -8,6 +8,15 @@ import type1 from './assets/images/type1.jpg'
 import sampletype from './assets/images/sampletype.jpg'
 import visual1 from './assets/images/visual1.jpg'
 import visual2 from './assets/images/visual2.jpg'
+import Carousel from "./Carousel";
+
+const styleGuideImages = [
+    { src: color1, alt: "color1" },
+    { src: type1, alt: "type1" },
+    { src: sampletype, alt: "sampletype" },
+    { src: visual1, alt: "visual1" },
+    { src: visual2, alt: "visual2" },
+];
 
 function PortfolioInst() {
     return (
@@ -47,22 +56,7 @@ function PortfolioInst() {
 
           <h2>Style Guide</h2>
           
-            <img src={color1}
-            alt= "color1"  
-            /> 
-        
-            <img src={type1}
-            alt= "type1"  
-            /> 
-            <img src={sampletype}
-            alt= "sampletype"  
-            /> 
-             <img src={visual1}
-            alt= "visual1"  
-            /> 
-            <img src={visual2}
-            alt= "visual2"  
-            /> 
+            <Carousel images={styleGuideImages} />
         <h2>Articulate Rise | Prototype</h2>
 
             <img src={levelup}
