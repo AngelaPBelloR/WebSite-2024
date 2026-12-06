@@ -27,6 +27,9 @@ function Footer() {
                                 <Link to="/instruction" className="nav-item">Instructional Design</Link>
                             </th>
                             <th>
+                                <Link to="/Products" className="nav-item">Goodies</Link>
+                            </th>
+                            <th>
                                 <Link to="/contact" className="nav-item">Contact</Link>
                             </th>
                             
