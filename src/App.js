@@ -31,7 +31,7 @@ function App() {
           <Link to="/about" className="nav-item">About</Link>
           <Link to="/projects" className="nav-item">Projects</Link>
           <Link to="/instruction" className="nav-item">Instructional Design</Link>
-          <Link to="/Products" className="nav-item">Products</Link>
+          <Link to="/Products" className="nav-item">Goodies</Link>
         </nav>
         <LocationProvider>
           <RoutesWithAnimation />
