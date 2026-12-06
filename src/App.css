@@ -32,7 +32,7 @@ h1 {
 }
 
 h2 {
-  margin-top: 1%;
+  margin-top: 3%;
   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   color: #5b6ab3;
 }
@@ -92,6 +92,7 @@ p {
 
 
 button {
+  margin-top: 15px;
   padding: 10px;
   border: 1px solid #5b6ab3;
   background-color: #5b6ab3;
@@ -313,4 +314,63 @@ nav>.nav-item:hover {
 }
 .demoPage {
   border: 1px solid #5b6ab3;
+}
+/* Image carousel */
+.carousel {
+  width: 100%;
+  max-width: 960px;
+  margin: 1em auto;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.carousel-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+
+.carousel .carousel-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  margin-top: 0.75em;
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 0.5em;
+}
+
+.carousel .carousel-dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid #5b6ab3;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.carousel .carousel-dot.active {
+  background-color: #5b6ab3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    transition: none;
+  }
 }
