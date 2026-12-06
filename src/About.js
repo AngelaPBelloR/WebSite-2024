@@ -56,7 +56,7 @@ function About() {
 
                 <div className="framel">
 
-                <p>Alongside visual and instructional, I love painting in oil on canvas. For several years,  I've learned art techniques and styles. My approach is realistic, illustrative, and colorfully displayed.</p>
+                <p>Alongside visual and instructional design, I love painting in oil on canvas. For several years,  I've learned art techniques and styles. My approach is realistic, illustrative, and colorfully displayed.</p>
                     
                     
                     <img
