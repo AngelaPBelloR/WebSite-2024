@@ -32,9 +32,6 @@ function Products() {
                         </button>
                     </a>
             
-
-
-                
                     <a href="https://www.amazon.com/dp/B0G2F4CZQ3" >
             
 
@@ -54,7 +51,7 @@ function Products() {
                      <h2>Benedict Egg Crash Course</h2>
                     <h1>Articulate Rise | Challenge 1</h1>
 
-                <p>Built in Articulate Rise 360, this bite-sized course shows home cooks how to pull off a 5-star brunch without breaking a sweat. In three simple phases, you’ll master a  foolproof hollandaise, nail the perfect poached egg, and plate up a restaurant-worthy Benny. It looks like haute cuisine, but with the right steps, it’s completely effortless.</p>
+                    <p>Built in Articulate Rise 360, this bite-sized course shows home cooks how to pull off a 5-star brunch without breaking a sweat. In three simple phases, you’ll master a  foolproof hollandaise, nail the perfect poached egg, and plate up a restaurant-worthy Benny. It looks like haute cuisine, but with the right steps, it’s completely effortless.</p>
                     <a href="https://share.articulate.com/aZbj3wPozlTsDg_iOnuEd" target="_blank" rel="noreferrer" >
                     <button>Learn more...
                     </button>
@@ -66,7 +63,7 @@ function Products() {
             
             <div className="parallel">  
                 <div className="framel"> 
-                <img src={bennystory}
+                    <img src={bennystory}
                         alt="bennystory"
                     />
 
@@ -81,9 +78,9 @@ function Products() {
                     </p>
 
                     <a href="https://360.articulate.com/review/content/722b0753-f0aa-4be2-95d9-6fac445d3b6b/review" target="_blank" rel="noreferrer" >
-                <button>Learn more...
-                </button>
-            </a> 
+                    <button>Learn more...
+                    </button>
+                     </a> 
                 </div>
 
 
