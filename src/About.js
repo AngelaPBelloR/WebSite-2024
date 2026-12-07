@@ -37,7 +37,7 @@ function About() {
                     <h1>Experience</h1>
 
                     <p>
-                   I specialize in t strong foundation in digital product design, front-end development, and data storytelling, I transform complex concepts into intuitive visual structures, interactive media, and accessible learning pathways. My work is grounded in the belief that effective learning design requires both compelling visual communication and research-backed educational frameworks.
+                   I specialize in strong foundation in digital product design, front-end development, and data storytelling, I transform complex concepts into intuitive visual structures, interactive media, and accessible learning pathways. My work is grounded in the belief that effective learning design requires both compelling visual communication and research-backed educational frameworks.
                     </p>
                 </div>
                 <div className="framer">
