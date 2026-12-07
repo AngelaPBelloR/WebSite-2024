@@ -37,7 +37,7 @@ function About() {
                     <h1>Experience</h1>
 
                     <p>
-                   I specialize in strong foundation in digital product design, front-end development, and data storytelling, I transform complex concepts into intuitive visual structures, interactive media, and accessible learning pathways. My work is grounded in the belief that effective learning design requires both compelling visual communication and research-backed educational frameworks.
+                    I am a visual designer and educator transitioning into learning experience design (LXD). With a background spanning fine arts, UI/UX prototyping, motion graphics, and front-end tools, I focus on bridging creative communication with cognitive learning science to build intuitive, accessible educational environments. My work is anchored in real-world educational equity. Serving as Coordinator of Special Projects and an ESL tutor at Triton College showed me firsthand the barriers diverse, non-traditional adult learners face when navigating complex instructional materials. I believe effective learning design is an ethical responsibility: reducing cognitive friction, eliminating structural hurdles, and empowering learners to reach their potential.
                     </p>
                 </div>
                 <div className="framer">
